@@ -1,1 +1,2 @@
 Version 1.0 - Java Module
+Version 1.1 - Java Module updated
