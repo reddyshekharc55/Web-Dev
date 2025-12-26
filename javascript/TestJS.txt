@@ -1,0 +1,3 @@
+Version 1.0 - JavaScript Module
+Version 1.1 - JavaScript Module incrementation
+
